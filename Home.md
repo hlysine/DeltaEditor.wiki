@@ -4,4 +4,4 @@ Welcome to the DeltaQuestionEditor-WPF wiki!
 
 ## How-tos
 
-How to import questions and images from an Excel spreadsheet?
+[How to import questions and images from an Excel spreadsheet?](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/How-to-import-questions-and-images-from-an-Excel-spreadsheet%3F)
