@@ -1,7 +1,9 @@
 Welcome to the DeltaQuestionEditor-WPF wiki!
 
-## Table of Contents
+## Getting Started
 
-### How-tos
+If you have existing work saved as an Excel file: 
+[Import from an Excel file](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Getting-Started:-Import-from-an-Excel-file)
 
-[How to import questions and images from an Excel spreadsheet?](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/How-to-import-questions-and-images-from-an-Excel-spreadsheet%3F)
+If you want to start working on a new topic:
+[Create a new question set](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Getting-Started:-Create-a-new-question-set)
