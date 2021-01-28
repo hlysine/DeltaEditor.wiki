@@ -10,7 +10,8 @@ If you want to start working on a new topic:
 
 ## Features Help
 
+[Insert media files](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Inserting-media-files)
+
 [Entering skill codes](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Entering-skill-codes)
 
 [Question set validation](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Question-set-validation)
-
