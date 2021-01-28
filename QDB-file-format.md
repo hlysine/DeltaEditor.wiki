@@ -24,72 +24,80 @@ The `Media` folder contains all the imported media files, renamed as their SHA1 
 
 `questionset.json` is minified when saved. Structure of the json file is documented below:
 
+-------------------
+
 ### Root object
 
-**Form**
+- **Form**
 
 An integer representing the form number. Ranges from 1 to 6.
 
-**Chapter**
+- **Chapter**
 
 An integer representing the chapter number. Ranges from 0 to 15, but not all values are valid (depends on `Form`)
 
-**Validation**
+- **Validation**
 
 A [Validation](#Validation) object
 
-**Questions**
+- **Questions**
 
 A list of [Question](#Question) objects
 
-**Media**
+- **Media**
 
 A list of [Media](#Media) objects
 
+-------------------
+
 ### Validation
 
-**Hash**
+- **Hash**
 
 The SHA1 hash of the minified version of this `questionset.json`, excluding the **Validation** field, when this question set is last validated successfully.
 
 This field is checked against the current SHA1 hash of the `questionset.json` to determine if the file has been edited after validation. 
 
-**Timestamp**
+- **Timestamp**
 
 The time when this question set is last validated, in local time zone expressed in ISO 8601 format.
 
+-------------------
+
 ### Question
 
-**Id**
+- **Id**
 
 A unique identifier (GUID) for this question.
 
-**Text**
+- **Text**
 
 The question text, formatted by Markdown, AsciiMath and LaTeX.
 
-**Answers**
+- **Answers**
 
 An array of strings with 4 elements. The first one is the correct answer and the remaining 3 are wrong. All answer texts are also formatted by Markdown, AsciiMath and LaTeX.
 
-**Difficulty**
+- **Difficulty**
 
 An integer ranging from 1 to 3
 
-**Skills**
+- **Skills**
 
 An array of strings. Each element is a skill code in the format `#.#.#`/`#.#.#.#`/`#.#.#.#.#`.
 
+-------------------
+
 ### Media
 
-**Id**
+- **Id**
 
 A unique identifier (SHA1 hash of the file) for this media object
 
-**FileName**
+- **FileName**
 
 File path to this file, relative to the root of the zip archive. This is also the file path used in Markdown code.
 
-**Name**
+- **Name**
 
 The original name of the file before import. Not referenced in Markdown code.
