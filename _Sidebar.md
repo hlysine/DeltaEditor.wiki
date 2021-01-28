@@ -13,3 +13,9 @@
   [Entering skill codes](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Entering-skill-codes)
 
   [Question set validation](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/Question-set-validation)
+
+**For Developers**
+
+  [List of messages](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/List-of-messages)
+
+  [QDB file format](https://github.com/Profound-Education-Centre/DeltaQuestionEditor-WPF/wiki/QDB-file-format)
