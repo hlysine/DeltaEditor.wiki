@@ -20,7 +20,7 @@ The `Media` folder contains all the imported media files, renamed as their SHA1 
 
 ## questionset.json
 
-[See a sample here](https://gist.github.com/Henry-YSLin/e064cf834c9310992cfc67f9e99e3f2e)
+[See a sample here](https://gist.github.com/hlysine/e064cf834c9310992cfc67f9e99e3f2e)
 
 `questionset.json` is minified when saved. Structure of the json file is documented below:
 
