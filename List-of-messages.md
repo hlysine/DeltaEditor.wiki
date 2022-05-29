@@ -4,4 +4,4 @@ All messages shown by the editor, including:
 - Excel import problems
 - Editor notifications
 
-are listed in [DeltaQuestionEditor-WPF/Consts](https://github.com/hlysine/DeltaQuestionEditor-WPF/tree/main/DeltaQuestionEditor-WPF/Consts)
+are listed in [DeltaEditor/Consts](https://github.com/hlysine/DeltaEditor/tree/main/DeltaEditor/Consts)
